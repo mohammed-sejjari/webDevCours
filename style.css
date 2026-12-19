@@ -56,4 +56,38 @@ p{
     padding: 12px 16px;
     font-size: 16px;
     font-weight: bold;
-    cursor: pointer;}
+    cursor: pointer;
+}
+
+.busy{
+    color: #991b1b;
+}
+
+#status_badge.busy{
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+body.dark {
+    background-color: #0f172a;
+    color: #f8fafc;
+}
+
+body.dark #profile_card {
+    background-color: #1e293b;
+    border-color: #334155;
+}
+
+body.dark p {
+    color: #cbd5e1;
+}
+
+body.dark #theme_btn {
+    background-color: #334155;
+    color: #f8fafc;
+    border-color: #475569;
+}
+
+body.dark .busy {
+    color: #475569;
+}
